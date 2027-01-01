@@ -1,12 +1,15 @@
 {
-  "nr": 6,
-  "name": "1.4",
-  "sha256": "766bace553a575da181ff8928357378e3527caf85c455a303282433d7a81bcdd",
-  "groesse": 2841669,
+  "nr": 8,
+  "name": "1.6",
+  "sha256": "04d4978afcd755818c9cade80ed3ee1212319bf83708adf66a248f438b1cd8f3",
+  "groesse": 2939973,
   "neu": [
-    "Verbindung testen: sucht den passenden Weg zu deinem Anbieter",
-    "Adresse und Gerätenummer dürfen ungenauer sein",
-    "App-Kennung pro Anbieter wählbar",
-    "Meldungen nennen Fehlercode und fehlenden Port"
+    "Kinobanner mit bis zu 10 Filmen, mit eigenem TMDB-Schlüssel",
+    "Startseite mit zuletzt gesehenen Sendern und neuen Filmen",
+    "Programm mit Gruppen, Jetzt-Linie und allen Tagen je Sender",
+    "Suche nach Live, Filmen und Serien, Lieblingssprachen",
+    "Anbieter wählen, mehrere Links vergleichen, Listen aktualisieren",
+    "Eigene Tasten für Spulen, voriger Sender und nächste Folge",
+    "Ton und Bild von Hand angleichen"
   ]
 }
