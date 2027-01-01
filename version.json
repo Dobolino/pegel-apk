@@ -1,15 +1,16 @@
 {
-  "nr": 8,
-  "name": "1.6",
-  "sha256": "04d4978afcd755818c9cade80ed3ee1212319bf83708adf66a248f438b1cd8f3",
-  "groesse": 2939973,
+  "nr": 9,
+  "name": "1.7",
+  "sha256": "8e9648da5ae1a69537d7eba95b320d72537a2439d3be9216c9c2d95f198df6e8",
+  "groesse": 2956453,
   "neu": [
-    "Kinobanner mit bis zu 10 Filmen, mit eigenem TMDB-Schlüssel",
-    "Startseite mit zuletzt gesehenen Sendern und neuen Filmen",
-    "Programm mit Gruppen, Jetzt-Linie und allen Tagen je Sender",
-    "Suche nach Live, Filmen und Serien, Lieblingssprachen",
-    "Anbieter wählen, mehrere Links vergleichen, Listen aktualisieren",
-    "Eigene Tasten für Spulen, voriger Sender und nächste Folge",
-    "Ton und Bild von Hand angleichen"
+    "Schnellere Suche",
+    "Kleines Vorschaubild beim Vorspulen im geladenen Film",
+    "Ladezeichen mit Wellen",
+    "Durchsichtige Menüs über dem Bild",
+    "Puffer beim Schauen einstellen, ab 1 GB",
+    "Einstellungen mit Erklärung rechts",
+    "Mehrere Links pro Anbieter mit Hauptlink",
+    "Listen laden nachts von selbst"
   ]
 }
