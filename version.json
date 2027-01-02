@@ -1,10 +1,11 @@
 {
-  "nr": 14,
-  "name": "1.12",
-  "sha256": "d1450d44067276be9b9478bf4b08ed54243c6a3a23267479f5f20e593c7cbf31",
-  "groesse": 3054809,
+  "nr": 15,
+  "name": "1.13",
+  "sha256": "56eab39ac144ac9b5a74634f9a06c20bef4db417e98258af3e6e325b489f9630",
+  "groesse": 3054805,
   "neu": [
-    "Filter bei Filmen und Serien öffnet sofort",
-    "Genres und Sprachen zählt Pegel im Hintergrund vor"
+    "Puffer nimmt einen Anteil des freien Speichers: 40, 60 oder 80 Prozent, Vorwahl 60",
+    "Gilt für Box, Stick und Laufwerk, ein Zehntel des Speichers bleibt frei",
+    "Pegel behält bis zu 12 frühere Filme, solange sie in den halben Anteil passen"
   ]
 }
