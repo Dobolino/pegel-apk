@@ -1,18 +1,18 @@
 {
-  "nr": 10,
-  "name": "1.8",
-  "sha256": "b946c9750663f512840a5374682cec674867640852d115b21c44440d38e59196",
-  "groesse": 3005657,
+  "nr": 11,
+  "name": "1.9",
+  "sha256": "0fe1ef4bfaa4fd7101bc5116cc1fc87c9c2b178acc70c4d2344287d1c40f0109",
+  "groesse": 3022041,
   "neu": [
-    "Ein Menü je Titel über die Menütaste oder langes OK",
-    "Farbtasten für Favorit, Gesehen und Suche",
-    "Fehlstart mit Auswahl: andere Quelle, erneut versuchen, Zurück",
-    "Nächste Folge als kleines Feld unten rechts",
-    "Spulen springt nach kurzer Ruhe von selbst",
-    "Bild und Ton in einem Knopf, mit «Stimmen lauter» und «Lautstärke ausgleichen»",
-    "«Bist du noch da?» nach langer Zeit ohne Taste",
-    "Herz und Gesehen erscheinen sofort",
-    "Nachsichtige Suche, Suchindex im Hintergrund",
-    "Gruppen und Quellen nach deinen Sprachen geordnet"
+    "Mehrere Sender zugleich: zwei oder vier Bilder, Ton folgt der Auswahl",
+    "Raster bleibt beim Blättern in derselben Spalte",
+    "Note des Anbieters unter jedem Plakat",
+    "Schärferes Bild zu Weiterschauen auf der Startseite",
+    "Knopf für die nächste Folge neben Vor",
+    "Film läuft weiter, wenn du beim Schauen in die Einstellungen gehst",
+    "Menüs im Player mit festen Zeilen, Zurück führt zur selben Zeile",
+    "Zeitachse bleibt beim Spulen an ihrem Ort",
+    "Kein grünes Vorschaubild mehr bei Dolby Vision",
+    "Farblegende überdeckt keine Titel mehr"
   ]
 }
