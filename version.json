@@ -1,18 +1,19 @@
 {
-  "nr": 11,
-  "name": "1.9",
-  "sha256": "0fe1ef4bfaa4fd7101bc5116cc1fc87c9c2b178acc70c4d2344287d1c40f0109",
-  "groesse": 3022041,
+  "nr": 12,
+  "name": "1.10",
+  "sha256": "09b6e22d4c2ac3e3bf75540a4a9156afcdd560afec5b04f68ee7afb4219d5b0b",
+  "groesse": 3054809,
   "neu": [
-    "Mehrere Sender zugleich: zwei oder vier Bilder, Ton folgt der Auswahl",
-    "Raster bleibt beim Blättern in derselben Spalte",
-    "Note des Anbieters unter jedem Plakat",
-    "Schärferes Bild zu Weiterschauen auf der Startseite",
-    "Knopf für die nächste Folge neben Vor",
-    "Film läuft weiter, wenn du beim Schauen in die Einstellungen gehst",
-    "Menüs im Player mit festen Zeilen, Zurück führt zur selben Zeile",
-    "Zeitachse bleibt beim Spulen an ihrem Ort",
-    "Kein grünes Vorschaubild mehr bei Dolby Vision",
-    "Farblegende überdeckt keine Titel mehr"
+    "Tab Sport: Spiele von heute aus dem Programm deiner Sportsender",
+    "Home zeigt oben die neusten Filme deiner Anbieter, auch ohne TMDB",
+    "Raster rollt reihenweise, keine halbe Reihe mehr im Bild",
+    "Anbieter laden: Sender, Filme, Serien mit Menge und Prozent",
+    "Knopf zum Aktualisieren aller Anbieter neben den Einstellungen",
+    "Gruppenseite mit Gesamtzahl, Alle an und Alle aus melden sich",
+    "Was bremst? zeigt Startzeit, Zeit bis zum Bild, Ruckler und Hänger",
+    "Titelseite rollt bei Abspielen wieder nach oben",
+    "Sprachsuche ohne Google-Leiste",
+    "Anbieter entfernen meldet Beginn und Ende",
+    "Ruhiges Ladezeichen"
   ]
 }
