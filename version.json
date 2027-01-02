@@ -1,11 +1,10 @@
 {
-  "nr": 13,
-  "name": "1.11",
-  "sha256": "5769d467407e28ab458d0bb416ebd23b0d18f90c4dd021e1d575d59a9a8b5019",
-  "groesse": 3054805,
+  "nr": 14,
+  "name": "1.12",
+  "sha256": "d1450d44067276be9b9478bf4b08ed54243c6a3a23267479f5f20e593c7cbf31",
+  "groesse": 3054809,
   "neu": [
-    "Gesehenes sichern: gesehene Filme, Stände und Favoriten als Datei, unter Einstellungen ganz unten",
-    "Zurückholen auf einer anderen Box oder nach dem Löschen der App-Daten",
-    "Herz auf einer Gruppe gilt sofort, auch während ein Abgleich läuft"
+    "Filter bei Filmen und Serien öffnet sofort",
+    "Genres und Sprachen zählt Pegel im Hintergrund vor"
   ]
 }
