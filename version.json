@@ -1,19 +1,11 @@
 {
-  "nr": 12,
-  "name": "1.10",
-  "sha256": "09b6e22d4c2ac3e3bf75540a4a9156afcdd560afec5b04f68ee7afb4219d5b0b",
-  "groesse": 3054809,
+  "nr": 13,
+  "name": "1.11",
+  "sha256": "5769d467407e28ab458d0bb416ebd23b0d18f90c4dd021e1d575d59a9a8b5019",
+  "groesse": 3054805,
   "neu": [
-    "Tab Sport: Spiele von heute aus dem Programm deiner Sportsender",
-    "Home zeigt oben die neusten Filme deiner Anbieter, auch ohne TMDB",
-    "Raster rollt reihenweise, keine halbe Reihe mehr im Bild",
-    "Anbieter laden: Sender, Filme, Serien mit Menge und Prozent",
-    "Knopf zum Aktualisieren aller Anbieter neben den Einstellungen",
-    "Gruppenseite mit Gesamtzahl, Alle an und Alle aus melden sich",
-    "Was bremst? zeigt Startzeit, Zeit bis zum Bild, Ruckler und Hänger",
-    "Titelseite rollt bei Abspielen wieder nach oben",
-    "Sprachsuche ohne Google-Leiste",
-    "Anbieter entfernen meldet Beginn und Ende",
-    "Ruhiges Ladezeichen"
+    "Gesehenes sichern: gesehene Filme, Stände und Favoriten als Datei, unter Einstellungen ganz unten",
+    "Zurückholen auf einer anderen Box oder nach dem Löschen der App-Daten",
+    "Herz auf einer Gruppe gilt sofort, auch während ein Abgleich läuft"
   ]
 }
