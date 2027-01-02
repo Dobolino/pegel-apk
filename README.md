@@ -10,8 +10,8 @@ Zum Abtippen in Downloader, alles klein, ohne Code:
 
     github.com/dobolino/pegel-apk/raw/main/pegel.apk
 
-Version 1.7, SHA-256:
+Version 1.8, SHA-256:
 
-    8e9648da5ae1a69537d7eba95b320d72537a2439d3be9216c9c2d95f198df6e8
+    b946c9750663f512840a5374682cec674867640852d115b21c44440d38e59196
 
 Ab Version 1.2 aktualisiert sich Pegel selbst: Einstellungen, Update. `version.json` beschreibt dafür die letzte Version.

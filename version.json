@@ -1,16 +1,18 @@
 {
-  "nr": 9,
-  "name": "1.7",
-  "sha256": "8e9648da5ae1a69537d7eba95b320d72537a2439d3be9216c9c2d95f198df6e8",
-  "groesse": 2956453,
+  "nr": 10,
+  "name": "1.8",
+  "sha256": "b946c9750663f512840a5374682cec674867640852d115b21c44440d38e59196",
+  "groesse": 3005657,
   "neu": [
-    "Schnellere Suche",
-    "Kleines Vorschaubild beim Vorspulen im geladenen Film",
-    "Ladezeichen mit Wellen",
-    "Durchsichtige Menüs über dem Bild",
-    "Puffer beim Schauen einstellen, ab 1 GB",
-    "Einstellungen mit Erklärung rechts",
-    "Mehrere Links pro Anbieter mit Hauptlink",
-    "Listen laden nachts von selbst"
+    "Ein Menü je Titel über die Menütaste oder langes OK",
+    "Farbtasten für Favorit, Gesehen und Suche",
+    "Fehlstart mit Auswahl: andere Quelle, erneut versuchen, Zurück",
+    "Nächste Folge als kleines Feld unten rechts",
+    "Spulen springt nach kurzer Ruhe von selbst",
+    "Bild und Ton in einem Knopf, mit «Stimmen lauter» und «Lautstärke ausgleichen»",
+    "«Bist du noch da?» nach langer Zeit ohne Taste",
+    "Herz und Gesehen erscheinen sofort",
+    "Nachsichtige Suche, Suchindex im Hintergrund",
+    "Gruppen und Quellen nach deinen Sprachen geordnet"
   ]
 }
